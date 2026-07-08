@@ -72,6 +72,4 @@ This project is being built incrementally as a learning exercise. Planned next s
 - [ ] **Configurable stopword list** — load stopwords from an external file instead of hardcoding them
 - [ ] **Incremental indexing** — detect and index only new/changed files instead of a full re-scan
 
-## Learning Goals
-
-This project was built to strengthen practical C++ skills: STL containers for real-world problems, file system traversal, string processing, and designing data structures around actual query patterns rather than theory alone.
+Built in c++ by NubDev❤️‍🔥
