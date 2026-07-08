@@ -25,7 +25,7 @@ int main() {
             continue;
         }
 
-        engine.search(query);
+        engine.adv_search(query);
         cout << "\n";
     }
 
