@@ -1,0 +1,100 @@
+Programming is the process of writing instructions that a computer can execute.
+A program consists of multiple statements.
+Every programming language has its own syntax and rules.
+Good programmers focus on writing clean and readable code.
+
+Variables are used to store data.
+A variable has a name and a value.
+Variables can hold numbers, text, or logical values.
+The value of a variable can change during program execution.
+
+Data types define the kind of data stored in a variable.
+Integer values represent whole numbers.
+Floating-point values represent decimal numbers.
+Strings store sequences of characters.
+Boolean values can be either true or false.
+
+Operators perform calculations on data.
+Arithmetic operators include addition, subtraction, multiplication, and division.
+Comparison operators compare two values.
+Logical operators combine multiple conditions.
+
+Conditional statements control program flow.
+The if statement executes code when a condition is true.
+The else statement executes when the condition is false.
+Nested conditions allow more complex decision making.
+
+Loops repeat a block of code.
+The for loop is useful when the number of iterations is known.
+The while loop continues until a condition becomes false.
+The do-while loop executes at least once.
+
+Functions divide programs into reusable blocks.
+A function may accept parameters.
+A function may return a value.
+Functions improve readability and reduce duplicate code.
+
+Arrays store multiple values of the same type.
+Array elements are accessed using indexes.
+The first element is usually stored at index zero.
+Arrays are useful for processing collections of data.
+
+Strings are commonly used in applications.
+Strings can be concatenated together.
+Programs often search for words inside strings.
+String comparison is important in many algorithms.
+
+Object-oriented programming organizes code into classes.
+A class defines the structure of an object.
+Objects contain data and methods.
+Encapsulation improves software design.
+Inheritance allows one class to reuse another.
+Polymorphism enables flexible program behavior.
+
+The C programming language influenced many modern languages.
+C++ extends C with object-oriented features.
+Java is widely used for enterprise applications.
+Python is popular for data science and automation.
+JavaScript powers interactive web applications.
+
+Compilers translate source code into machine code.
+Interpreters execute code directly.
+Compilation usually produces faster programs.
+Syntax errors prevent successful compilation.
+
+Debugging is an important programming skill.
+Programmers use breakpoints to inspect variables.
+Logging helps identify unexpected behavior.
+Testing ensures that software works correctly.
+
+Algorithms solve problems efficiently.
+Linear search checks each element one by one.
+Binary search works on sorted data.
+Sorting algorithms arrange data into order.
+Efficient algorithms reduce execution time.
+
+Data structures organize information.
+Stacks follow the last in first out principle.
+Queues follow the first in first out principle.
+Trees represent hierarchical relationships.
+Graphs model networks and connections.
+Hash tables provide fast lookups.
+
+Version control systems track code changes.
+Git is the most popular version control system.
+Developers create commits to save progress.
+Branches allow independent development.
+Repositories store project history.
+
+Software engineering involves planning and maintenance.
+Requirements define what software should accomplish.
+Design determines the overall architecture.
+Implementation converts designs into code.
+Testing verifies functionality.
+Maintenance fixes bugs and adds new features.
+
+Practice is the key to becoming a better programmer.
+Reading code improves understanding.
+Writing projects develops practical skills.
+Solving programming problems builds confidence.
+Continuous learning helps programmers adapt to new technologies.
